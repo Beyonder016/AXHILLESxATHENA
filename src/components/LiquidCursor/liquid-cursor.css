@@ -1,0 +1,65 @@
+.liquid-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  filter: drop-shadow(-8px -10px 46px #0000005f);
+  backdrop-filter:
+    brightness(1.1)
+    blur(2px)
+    url(#liquidCursorDisplacementFilter);
+  -webkit-backdrop-filter:
+    brightness(1.1)
+    blur(2px);
+  pointer-events: none;
+  transform: translate3d(-120px, -120px, 0);
+  opacity: 0;
+  z-index: 2147483647;
+  transition:
+    width 0.18s ease,
+    height 0.18s ease,
+    opacity 0.14s ease;
+}
+
+.liquid-cursor::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: 0;
+  box-shadow:
+    inset 6px 6px 0px -6px rgba(255, 255, 255, 0.7),
+    inset 0 0 8px 1px rgba(255, 255, 255, 0.7);
+}
+
+.liquid-cursor.is-visible {
+  opacity: 1;
+}
+
+.liquid-cursor.is-pointer {
+  width: 28px;
+  height: 28px;
+}
+
+.liquid-cursor.is-pressed {
+  width: 24px;
+  height: 24px;
+}
+
+body.liquid-cursor-enabled,
+body.liquid-cursor-enabled * {
+  cursor: none !important;
+}
+
+.liquid-cursor-filter {
+  display: none;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .liquid-cursor {
+    display: none !important;
+  }
+}

@@ -1,0 +1,157 @@
+@import url("https://fonts.cdnfonts.com/css/pp-neue-montreal");
+
+.kr-loader * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.kr-loader {
+  font-family: "PP Neue Montreal", sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100svh;
+  overflow: hidden;
+  z-index: 9999;
+  background: transparent;
+}
+
+.kr-loader h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 5rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.kr-loader h1 span {
+  font-family: "PP Editorial Old", "PP Neue Montreal";
+  font-weight: 500;
+  font-style: italic;
+  -webkit-font-smoothing: antialiased;
+}
+
+.kr-overlay {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.kr-block {
+  width: 100%;
+  height: 100%;
+  background: #303030;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+.kr-intro-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 0.25rem;
+}
+
+#kr-word-1 {
+  position: relative;
+  left: -0.5rem;
+  padding-right: 0.25rem;
+}
+
+.kr-word h1 {
+  font-size: 2.5rem;
+}
+
+.kr-divider {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  transform-origin: center top;
+  width: 1px;
+  height: 100%;
+  background-color: #fff;
+  transform: scaleY(0%);
+  will-change: transform;
+}
+
+.kr-spinner-container {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.kr-spinner {
+  width: 50px;
+  height: 50px;
+  border: 1.4px solid #fff;
+  border-top-color: rgba(255, 255, 255, 0.125);
+  border-radius: 50%;
+  animation: kr-spin 1s linear infinite;
+}
+
+@keyframes kr-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.kr-counter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.kr-count {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+}
+
+.kr-digit {
+  flex: 1;
+  padding-top: 1rem;
+}
+
+.kr-count .kr-digit h1 {
+  font-family: "PP Editorial Old", "PP Neue Montreal";
+  font-size: 15rem;
+  font-weight: 400;
+}
+
+/* animation starting positions */
+.kr-word,
+.kr-count .kr-digit {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.kr-word h1,
+.kr-count .kr-digit h1 {
+  position: relative;
+  transform: translateY(120%);
+  will-change: transform;
+}
+
+#kr-word-1 h1 {
+  transform: translateY(-120%);
+}
+
+#kr-word-2 h1 {
+  transform: translateY(120%);
+}
+
+@media (max-width: 900px) {
+  .kr-loader h1 {
+    font-size: 2.5rem;
+  }
+}

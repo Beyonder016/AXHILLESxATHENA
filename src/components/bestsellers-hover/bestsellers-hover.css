@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
+.bestsellers-hover-root {
+  --bestsellers-card-1-stroke: #e67339;
+  --bestsellers-card-2-stroke: #a66363;
+  --bestsellers-card-3-stroke: #eb3828;
+  --bestsellers-card-4-stroke: #a6a09d;
+  --bestsellers-card-5-stroke: #99938a;
+  --bestsellers-card-6-stroke: #5f7c98;
+  --bestsellers-card-base-stroke: #e0e0e0;
+  --bestsellers-card-copy: #000;
+  width: 100%;
+  font-family: "Google Sans", sans-serif;
+}
+
+.bestsellers-hover-root * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bestsellers-hover-root h1 {
+  font-size: clamp(3rem, 5vw, 7rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.05rem;
+}
+
+.bestsellers-hover-root h3 {
+  font-size: clamp(2rem, 2.5vw, 3rem);
+  font-weight: 450;
+  line-height: 1.25;
+  letter-spacing: -0.025rem;
+}
+
+.bestsellers-hover-root img,
+.bestsellers-hover-root svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bestsellers-hover-header,
+.bestsellers-hover-footer {
+  width: 100%;
+  padding: 15rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.bestsellers-hover-row {
+  width: 100%;
+  padding: 0 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.bestsellers-hover-card {
+  position: relative;
+  flex: 1;
+  aspect-ratio: 1;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.bestsellers-hover-svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1.5);
+  width: 100%;
+  height: 100%;
+}
+
+.bestsellers-hover-title {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  color: var(--bestsellers-card-copy);
+}
+
+.bestsellers-hover-word-mask {
+  display: inline-block;
+  overflow: hidden;
+  margin-right: 0.35em;
+}
+
+.bestsellers-hover-word {
+  display: inline-block;
+  will-change: transform;
+}
+
+@media (max-width: 1000px) {
+  .bestsellers-hover-row {
+    flex-direction: column;
+  }
+}

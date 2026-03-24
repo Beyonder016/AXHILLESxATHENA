@@ -1,0 +1,324 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&display=swap");
+
+@font-face {
+  font-family: "Mileast";
+  src:
+    local("Mileast Regular"),
+    local("Mileast"),
+    url("/Mileast-Regular.woff2") format("woff2"),
+    url("/Mileast-Regular.woff") format("woff"),
+    url("/Mileast-Regular.otf") format("opentype"),
+    url("/Mileast-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+body.pdp-open .navbar-backdrop,
+body.pdp-open .navbar-items {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.hero-page {
+  --base-100: #f9f4eb;
+  --base-200: #141414;
+  position: relative;
+  background-color: var(--base-100);
+  color: var(--base-200);
+}
+
+.hero-page * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero-page img,
+.hero-page video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-page a {
+  text-decoration: none;
+  color: var(--base-200);
+  font-family: "Host Grotesk", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 450;
+  line-height: 0.9;
+}
+
+.hero-title {
+  text-transform: uppercase;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(3rem, 5vw, 7rem);
+  font-weight: 900;
+  line-height: 0.8;
+}
+
+.navbar-backdrop,
+.navbar-img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100svh;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.navbar-background,
+.navbar-items {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50%;
+  min-width: 720px;
+  aspect-ratio: 16 / 9;
+  will-change: width, height;
+}
+
+.navbar-background {
+  overflow: hidden;
+  background-color: var(--base-100);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.navbar-background-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.navbar-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.navbar-logo {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  padding: 2.5rem;
+  pointer-events: all;
+  z-index: 2;
+}
+
+.navbar-logo.navbar-logo-pinned {
+  bottom: unset;
+  top: 0;
+  padding-top: 2.5rem;
+  padding-bottom: 0;
+}
+
+.navbar-logo a {
+  display: block;
+  width: 100%;
+}
+
+.navbar-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.navbar-links {
+  position: relative;
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: auto;
+}
+
+.navbar-links a {
+  color: #f9f4eb;
+  pointer-events: auto;
+}
+
+.navbar-link-button {
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: #f9f4eb;
+  font-family: "Host Grotesk", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 450;
+  line-height: 0.9;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.navbar-link-button:focus-visible {
+  outline: 2px solid rgba(249, 244, 235, 0.85);
+  outline-offset: 4px;
+}
+
+.navbar-cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.navbar-cart-badge {
+  min-width: 1.4rem;
+  height: 1.4rem;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: #ffbf2a;
+  color: #1b1400;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4rem;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  animation: navbar-cart-bump 320ms ease-out;
+}
+
+@keyframes navbar-cart-bump {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.5;
+  }
+
+  65% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.navbar-links:nth-child(1) {
+  padding: 2.5rem 5rem 0 2.5rem;
+}
+
+.navbar-links:nth-child(2) {
+  justify-content: flex-end;
+  padding: 2.5rem 2.5rem 0 5rem;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hero {
+  padding: 2.5rem 2.5rem 2.5rem 0;
+  justify-content: flex-end;
+  margin-top: 175svh;
+  color: #f9f4eb;
+}
+
+.hero .hero-side-text {
+  position: absolute;
+  top: 2.5rem;
+  left: 2.5rem;
+  z-index: 2;
+  margin: 0;
+  width: min(32%, 28rem);
+  text-align: left;
+  text-transform: uppercase;
+  font-family: "Mileast", "Times New Roman", serif;
+  font-size: clamp(1.75rem, 2.5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  transform: none;
+}
+
+.about {
+  height: 100svh;
+  padding: 0;
+}
+
+.hero .hero-title {
+  margin-left: auto;
+  text-align: right;
+  width: 50%;
+  transform: translateY(-0.45rem);
+}
+
+.about .hero-title {
+  width: 50%;
+}
+
+.about .billboard-root {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+}
+
+@media (max-width: 720px) {
+  .navbar-background,
+  .navbar-items {
+    min-width: 100%;
+  }
+
+  .navbar-items,
+  .navbar-links {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 0.5rem;
+  }
+
+  .navbar-items {
+    padding: 2rem;
+  }
+
+  .navbar-links:nth-child(1),
+  .navbar-links:nth-child(2) {
+    padding: 0;
+  }
+
+  .navbar-logo,
+  .navbar-logo.navbar-logo-pinned {
+    left: 0;
+    transform: translateX(0);
+  }
+
+  .hero {
+    height: 100svh;
+    margin-top: 0;
+  }
+
+  .hero .hero-title,
+  .about .hero-title {
+    padding: 2.5em;
+    width: 100%;
+    transform: translateY(-0.2rem);
+  }
+
+  .hero .hero-side-text {
+    position: static;
+    top: auto;
+    left: auto;
+    width: 100%;
+    padding: 0 2.5em;
+    margin-right: 0;
+    text-align: right;
+    transform: none;
+    font-size: clamp(1.25rem, 7vw, 2.5rem);
+  }
+}

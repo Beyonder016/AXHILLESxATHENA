@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap");
+
+.project-carousel-root {
+  --project-carousel-base-1: #5A1E2B;
+  --project-carousel-base-2: #A8C7D8;
+  --project-carousel-base-3: #D4A24C;
+  --project-carousel-base-4: #C47A2C;
+  width: 100%;
+}
+
+.project-carousel-root * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.project-carousel-root h1 {
+  text-transform: uppercase;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.project-carousel-root p {
+  text-transform: uppercase;
+  font-family: "DM Mono", monospace;
+  font-size: 0.9rem;
+}
+
+.project-carousel-sticky {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.project-carousel-sticky {
+  background-color: #020711;
+  background-image: url("/carousel_bg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  perspective: 1000px;
+}
+
+.project-carousel-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 65%;
+  height: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem;
+  border-radius: 1rem;
+  color: #fff;
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+.project-carousel-col {
+  flex: 1;
+  height: 100%;
+}
+
+.project-carousel-col-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.5rem;
+}
+
+.project-carousel-col-media {
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.project-carousel-col-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-carousel-card:nth-child(1) {
+  background-color: var(--project-carousel-base-1);
+}
+
+.project-carousel-card:nth-child(2) {
+  background-color: var(--project-carousel-base-2);
+}
+
+.project-carousel-card:nth-child(3) {
+  background-color: var(--project-carousel-base-3);
+}
+
+.project-carousel-card:nth-child(4) {
+  background-color: var(--project-carousel-base-4);
+}
+
+@media (max-width: 1000px) {
+  .project-carousel-card {
+    width: calc(100% - 4rem);
+    height: 75%;
+    flex-direction: column;
+  }
+
+  .project-carousel-col {
+    width: 100%;
+  }
+}

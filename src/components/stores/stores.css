@@ -1,0 +1,222 @@
+@import url("https://fonts.cdnfonts.com/css/newsflash-bb");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+.stores-root {
+  --stores-base-100: #8e9487;
+  --stores-base-200: #1e1e1c;
+  --stores-base-300: #9381ff;
+  --stores-base-400: #f0c808;
+  --stores-base-500: #bc4749;
+  --stores-base-600: #c2c1c2;
+  width: 100%;
+}
+
+.stores-root * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.stores-root img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stores-root h1 {
+  text-transform: uppercase;
+  font-family: "Newsflash BB", sans-serif;
+  font-size: clamp(3rem, 10vw, 15rem);
+  font-weight: 500;
+  letter-spacing: -0.025rem;
+  line-height: 1;
+}
+
+.stores-root p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 400;
+  letter-spacing: -0.025rem;
+  line-height: 1.25;
+}
+
+.stores-section {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+.stores-four {
+  height: 200svh;
+}
+
+.stores-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  transform: rotate(30deg);
+  transform-origin: bottom left;
+  will-change: transform;
+}
+
+.stores-one .stores-container {
+  background-color: var(--stores-base-100);
+  background-image: url("/story1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #000;
+}
+
+.stores-two .stores-container {
+  background-color: var(--stores-base-200);
+  background-image: url("/story2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.stores-three .stores-container {
+  background-color: var(--stores-base-300);
+  background-image: url("/story3.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #000;
+}
+
+.stores-four .stores-container {
+  background-color: var(--stores-base-400);
+  background-image: url("/story4.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #000;
+}
+
+.stores-five .stores-container {
+  background-color: var(--stores-base-500);
+  background-image: url("/story5.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.stores-six .stores-container {
+  background-color: var(--stores-base-600);
+  background-image: url("/story6.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #000;
+}
+
+.stores-six .stores-container {
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.stores-six h1,
+.stores-six p {
+  color: #fff;
+}
+
+.stores-six .stores-col {
+  width: 100%;
+}
+
+.stores-six .stores-col:nth-child(2) {
+  justify-content: flex-start;
+}
+
+.stores-six .stores-col:nth-child(2) p {
+  width: min(56%, 54rem);
+}
+
+.stores-col {
+  flex: 1;
+  display: flex;
+}
+
+.stores-col .stores-image {
+  width: 35%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.stores-one .stores-col:nth-child(2),
+.stores-five .stores-col:nth-child(2),
+.stores-six .stores-col:nth-child(2) {
+  align-items: flex-end;
+}
+
+.stores-two .stores-col:nth-child(2),
+.stores-three .stores-col:nth-child(2) {
+  align-items: flex-end;
+}
+
+.stores-four .stores-container {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.stores-four p {
+  width: 50%;
+}
+
+.stores-one h1,
+.stores-one p,
+.stores-three h1,
+.stores-three p,
+.stores-four h1,
+.stores-four p {
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+.stores-footer {
+  position: relative;
+  width: 100%;
+  height: 70svh;
+  padding: 2rem;
+  background-color: #0f0f0f;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 1000px) {
+  .stores-root p {
+    font-size: 1.25rem;
+  }
+
+  .stores-container {
+    flex-direction: column;
+  }
+
+  .stores-two .stores-col:nth-child(2),
+  .stores-three .stores-col:nth-child(2) {
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .stores-four {
+    height: 125svh;
+  }
+
+  .stores-four p {
+    width: 100%;
+  }
+}

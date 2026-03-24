@@ -1,0 +1,231 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Geist+Mono:wght@400;500;600&display=swap");
+
+.site-footer {
+  --footer-base: #ede6d7;
+  --footer-ink: #101010;
+  --footer-shadow: #1f1f1f;
+  --footer-accent: #d84b2a;
+  --footer-panel: #f7f0e1;
+  position: relative;
+  padding: 1rem 1rem 1.5rem;
+  background:
+    linear-gradient(180deg, #121212 0%, #181818 100%);
+  color: var(--footer-ink);
+  overflow-x: clip;
+}
+
+.site-footer-frame {
+  width: min(1360px, 100%);
+  margin: 0 auto;
+  overflow-x: clip;
+}
+
+.site-footer-topbar,
+.site-footer-card,
+.site-footer-bottom {
+  border: 3px solid var(--footer-ink);
+  background: var(--footer-base);
+  box-shadow: 8px 8px 0 var(--footer-shadow);
+}
+
+.site-footer-topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+}
+
+.site-footer-topbar > * {
+  min-width: 0;
+}
+
+.site-footer-stamp {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.6rem;
+  border: 3px solid var(--footer-ink);
+  background: var(--footer-accent);
+  color: #fff;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  flex-shrink: 0;
+}
+
+.site-footer-kicker,
+.site-footer-label,
+.site-footer-bottom p {
+  margin: 0;
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.site-footer-kicker,
+.site-footer-label {
+  font-size: 0.68rem;
+}
+
+.site-footer-brand {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.site-footer-topbar h2 {
+  margin: 0.2rem 0 0;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  line-height: 0.85;
+  text-transform: uppercase;
+}
+
+.site-footer-copy {
+  max-width: 34rem;
+  margin: 0;
+  align-self: center;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.site-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.site-footer-card {
+  padding: 0.85rem;
+  min-width: 0;
+}
+
+.site-footer-list {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.7rem;
+}
+
+.site-footer-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.72rem 0.8rem;
+  border: 3px solid var(--footer-ink);
+  background: var(--footer-panel);
+  box-shadow: 4px 4px 0 var(--footer-shadow);
+  color: inherit;
+  text-decoration: none;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background 0.15s ease;
+  min-width: 0;
+}
+
+.site-footer-list a:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--footer-shadow);
+  background: #fff;
+}
+
+.site-footer-list a span:last-child {
+  color: #5b5b5b;
+  text-align: right;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.site-footer-card-status {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.site-footer-status-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem;
+  border: 3px solid var(--footer-ink);
+  background: #111;
+  color: #f5f5f5;
+  box-shadow: 4px 4px 0 var(--footer-shadow);
+  font-family: "Geist Mono", monospace;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+}
+
+.site-footer-dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: #7fff61;
+  border: 2px solid #f5f5f5;
+  flex-shrink: 0;
+}
+
+.site-footer-meta {
+  display: grid;
+  gap: 0.55rem;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.74rem;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.site-footer-meta p {
+  margin: 0;
+}
+
+.site-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 1180px) {
+  .site-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .site-footer {
+    padding: 0.85rem 0.85rem 1.2rem;
+  }
+
+  .site-footer-topbar,
+  .site-footer-card,
+  .site-footer-bottom {
+    box-shadow: 6px 6px 0 var(--footer-shadow);
+  }
+
+  .site-footer-topbar {
+    flex-direction: column;
+    padding: 0.95rem;
+  }
+
+  .site-footer-brand {
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .site-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer-bottom {
+    flex-direction: column;
+  }
+}
